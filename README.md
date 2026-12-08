@@ -10,7 +10,12 @@ I like practical engineering, mature (legacy) systems and software that survives
 
 ## Support
 
-If any of my work has helped you, you can buy me a coffee (machine) or two.
+If your team relies on JRuby / Rails infrastructure in production, the most direct ways to support ongoing maintenance are:
+
+- **[GitHub Sponsors](https://github.com/sponsors/kares)** — monthly or one-time sponsorship for individuals and companies
+- **[kares.org](https://kares.org)** — commercial support, JRuby/Rails upgrade consulting, or invoiced corporate sponsorship
+
+If any of my work has helped you personally, you can also buy me a coffee (machine) or two:
 
 <table>
   <tr>
